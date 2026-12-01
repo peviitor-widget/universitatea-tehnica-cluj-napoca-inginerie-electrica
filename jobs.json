@@ -1,91 +1,39 @@
 [
   {
-    "url": "https://www.elektrosmart.ro/cariere/inginer-electric",
-    "title": "Inginer Electric",
-    "company": "ELEKTROSMART ELECTRIC S.R.L.",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
     "location": [
-      "Galați",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.537Z",
+    "date": "2026-11-30T23:35:49Z",
     "status": "scraped",
     "tags": [
-      "instalatii electrice",
-      "CAD electric"
+      "proiectare instalatii",
+      "echipamente electrice"
     ],
-    "matchPercentage": 93,
-    "reason": "Proiectarea instalațiilor electrice în AutoCAD corespunde direct competențelor de proiectare și CAD, fără cerință de senioritate."
+    "matchPercentage": 87,
+    "reason": "Proiectare instalatii electrice primare din statii si dimensionarea echipamentelor electrice."
   },
   {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3413422",
-    "title": "INGINER RETELE ELECTRICE",
-    "company": "ELECTROCONSTRUCTIA ELCO SA",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ",
+    "title": "Inginer Proiectare Instalatii Electrice Primare",
+    "company": "ELECTROGRUP SA",
     "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.570Z",
-    "status": "scraped",
-    "tags": [
-      "analiza retelelor",
-      "distributie energie"
-    ],
-    "matchPercentage": 92,
-    "reason": "Inginer rețele electrice cu studii superioare și sub 3 ani experiență, potrivire directă cu analiza rețelelor și distribuția energiei."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456665",
-    "title": "ELECTRICIAN ECHIPAMENTE ELECTRICE SI ENERGETICE",
-    "company": "IANUS SRL",
-    "location": [
-      "Zalău",
+      "Bucuresti",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T07:37:12.910Z",
+    "date": "2026-11-30T23:35:49Z",
     "status": "scraped",
     "tags": [
-      "echipamente electrice",
-      "mentenanță electrică"
+      "proiectare instalatii",
+      "echipamente electrice"
     ],
-    "matchPercentage": 85,
-    "reason": "Electrician pe echipamente electrice și energetice, fără experiență cerută, domeniu direct relevant."
-  },
-  {
-    "url": "https://simtel.ro/cariere/supervizor-scada-automatizari-energie-regenerabila",
-    "title": "Supervizor SCADA / Automatizări – Energie Regenerabilă",
-    "company": "SIMTEL GRUP SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.535Z",
-    "status": "scraped",
-    "tags": [
-      "automatizări",
-      "achiziție date"
-    ],
-    "matchPercentage": 85,
-    "reason": "Configurare SCADA, rețele de fibră optică și protocoale Modbus/IEC 104/DNP3, domeniu direct relevant și nivel mid."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456910",
-    "title": "TEHNICIAN MENTENANTA ELECTROMECANICA – AUTOMATICA ECHIPAMENTE INDUSTRIALE",
-    "company": "L AUTO SRL",
-    "location": [
-      "Târgu Jiu",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T07:37:12.923Z",
-    "status": "scraped",
-    "tags": [
-      "automatizare",
-      "mentenanta electrica"
-    ],
-    "matchPercentage": 85,
-    "reason": "Tehnician de mentenanță electromecanică și automatizare a echipamentelor industriale, sub 3 ani experiență, domeniu direct."
+    "matchPercentage": 87,
+    "reason": "Proiectare instalatii electrice primare din statii si dimensionarea echipamentelor electrice."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3384386",
@@ -99,11 +47,11 @@
     "date": "2026-11-29T20:57:48.569Z",
     "status": "scraped",
     "tags": [
-      "instalatii electrice",
-      "reglaj automat"
+      "automatizare",
+      "protecție"
     ],
     "matchPercentage": 85,
-    "reason": "Montare si reparatii de aparataj de protectie, relee si automatizari, cu sub 3 ani experienta."
+    "reason": "Electrician montare/reparații aparataj protecție, relee, automatizări; nivel cu <3 ani și școală profesională, potrivit pentru intrare în domeniu electric."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3442018",
@@ -117,11 +65,11 @@
     "date": "2026-11-29T20:57:48.550Z",
     "status": "scraped",
     "tags": [
-      "instalatii electrice",
-      "reglaj automat"
+      "relee",
+      "automatizare"
     ],
     "matchPercentage": 85,
-    "reason": "Aceleasi sarcini de electrician protectii si automatizari, nivel junior cu sub 3 ani."
+    "reason": "Electrician montare/reparații aparataj protecție, relee, automatizări; experiență <3 ani, domeniu direct relevant pentru inginerie electrică."
   },
   {
     "url": "https://mediere.anofm.ro/app/module/mediere/job/3439309",
@@ -135,64 +83,312 @@
     "date": "2026-11-29T20:57:48.550Z",
     "status": "scraped",
     "tags": [
-      "instalatii electrice",
-      "reglaj automat"
+      "protecție",
+      "automatizare"
     ],
     "matchPercentage": 85,
-    "reason": "Montaj si reparatii de relee si automatizari electrice, experienta sub 3 ani."
+    "reason": "Electrician montare/reparații aparataj protecție, relee, automatizări; nivel entry/junior cu <3 ani, potrivit domeniului electric."
   },
   {
-    "url": "https://www.erbasu.ro/job/inginer-instalatii-electrice-si-automatizari",
-    "title": "Inginer Instalații Electrice și Automatizări - Construcții Erbașu",
-    "company": "ERBASU EDIL CONSTRUCT SA",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/EtbUWrw5yM",
+    "title": "Inginer Proiectant Joasa Tensiune &amp; Curenti Slabi",
+    "company": "DIRECT ONE SA",
     "location": [
-      "București",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T22:08:20.080Z",
+    "date": "2026-11-30T23:35:46Z",
     "status": "scraped",
     "tags": [
-      "instalații electrice",
-      "automatizări"
+      "instalatii electrice",
+      "CAD/CAE"
     ],
-    "matchPercentage": 82,
-    "reason": "Execuția instalațiilor electrice și automatizărilor folosește direct competențele, iar nivelul de inginer fără cerințe de senioritate e potrivit."
+    "matchPercentage": 83,
+    "reason": "Proiectarea instalațiilor de joasă tensiune și curenți slabi se potrivește direct cu competențele de proiectare electrică."
   },
   {
-    "url": "https://simtel.ro/cariere/supervizor-lucrari-electrice-energie-regenerabila",
-    "title": "Supervizor Lucrări Electrice – Energie Regenerabilă",
-    "company": "SIMTEL GRUP SRL",
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
+    "title": "Inginer Proiectant Instalatii Secundare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "reglaj automat"
+    ],
+    "matchPercentage": 82,
+    "reason": "Proiectarea instalațiilor secundare, protecțiilor și automatizărilor se potrivește direct cu competențele de inginerie electrică."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
+    "title": "Inginer Proiectant Instalatii Secundare",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "reglaj automat"
+    ],
+    "matchPercentage": 82,
+    "reason": "Rolul de proiectant instalații secundare implică direct proiectare electrică, protecții și automatizare."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160562749-working-student-laboratory-support-electronics-testing",
+    "title": "Working Student Laboratory Support (Electronics Testing)",
+    "company": "ROBERT BOSCH SRL",
     "location": [
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.535Z",
+    "date": "2026-11-30T18:51:36.823Z",
     "status": "scraped",
     "tags": [
-      "instalații electrice",
-      "surse regenerabile"
+      "electronica",
+      "testare"
     ],
     "matchPercentage": 82,
-    "reason": "Supervizare de lucrări electrice cu verificare de scheme unifilare în AutoCAD, echipamente MT/ÎT și norme ANRE/NTE, nivel mid fără cerință de senioritate."
+    "reason": "Working student în testare și analiză electronică, folosește direct măsurări și electronică la nivel de student."
   },
   {
-    "url": "https://fulbac.ro/cariere/consultant-tehnic-teren",
-    "title": "Consultant tehnic teren (instalații electrice)",
-    "company": "FULBAC CONSTRUCT DESIGN SRL",
+    "url": "https://cemacon.ro/cariere/electrician-productie/",
+    "title": "Electrician productie",
+    "company": "CEMACON SA",
     "location": [
-      "București",
+      "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.530Z",
+    "date": "2026-11-30T18:04:04.096Z",
+    "status": "scraped",
+    "tags": [
+      "mentenanta electrica",
+      "masurari electrice"
+    ],
+    "matchPercentage": 80,
+    "reason": "Electrician de producție pentru întreținerea și diagnosticarea instalațiilor și echipamentelor electrice, potrivit domeniului și nivelului."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w",
+    "title": "Inginer Implementare Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Piatra-Neamt",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
     "status": "scraped",
     "tags": [
       "instalatii electrice",
-      "securitate electrica"
+      "masurari electrice"
     ],
-    "matchPercentage": 82,
-    "reason": "Consultant tehnic pe instalații electrice cu evaluare pe teren și verificări de conformitate, domeniu direct și fără cerințe de senioritate."
+    "matchPercentage": 78,
+    "reason": "Studiaza proiecte electrice MT/IT si executa masurari si verificari electrice, folosind competente directe."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf",
+    "title": "Inginer Implementare Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Sibiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "masurari electrice"
+    ],
+    "matchPercentage": 78,
+    "reason": "Studiaza proiecte electrice MT/IT si executa masurari si verificari electrice, folosind competente directe."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/qYiMOOmNyb",
+    "title": "Inginer Ofertare Regenerabile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Cluj-Napoca",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "energie regenerabila",
+      "proiectare electrica"
+    ],
+    "matchPercentage": 78,
+    "reason": "Rolul de inginer ofertare pentru regenerabile implica solutii tehnice fotovoltaice, relevante pentru competentele de energie regenerabila si proiectare electrica."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/LMxWN4v9hE",
+    "title": "Inginer Ofertare Regenerabile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "energie regenerabila",
+      "proiectare electrica"
+    ],
+    "matchPercentage": 78,
+    "reason": "Pozitia este similara cu rolul de ofertare regenerabile si presupune elaborarea de solutii tehnice fotovoltaice relevante domeniului electric."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3236413",
+    "title": "TEHNICIAN ELECTRONICA",
+    "company": "UNICONSTRUCT SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T20:57:48.587Z",
+    "status": "scraped",
+    "tags": [
+      "electronica",
+      "mentenanta"
+    ],
+    "matchPercentage": 76,
+    "reason": "Tehnician electronică fără experiență cerută, folosește cunoștințe de electronică și măsurări."
+  },
+  {
+    "url": "https://www.randstad.ro/locuri-de-munca/inginer-ofertare-proiecte-fotovoltaice_voluntari_5522/",
+    "title": "inginer ofertare - proiecte fotovoltaice",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "Voluntari",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:18:10.139Z",
+    "status": "scraped",
+    "tags": [
+      "energie regenerabila",
+      "proiectare electrica"
+    ],
+    "matchPercentage": 76,
+    "reason": "Ingineria de ofertare pentru proiecte fotovoltaice este relevanta pentru competentele de energie regenerabila si proiectare electrica."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/sb5lRNop3u",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Iași",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "calitate fiabilitate",
+      "instalatii electrice"
+    ],
+    "matchPercentage": 75,
+    "reason": "Rolul de inginer calitate electrice folosește competențe relevante din instalații electrice și calitate, iar nivelul nu este specificat ca senior."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "calitate fiabilitate",
+      "instalatii electrice"
+    ],
+    "matchPercentage": 75,
+    "reason": "Postul de inginer calitate electrice este relevant pentru verificarea și conformitatea lucrărilor electrice."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3456910",
+    "title": "TEHNICIAN MENTENANTA ELECTROMECANICA – AUTOMATICA ECHIPAMENTE INDUSTRIALE",
+    "company": "L AUTO SRL",
+    "location": [
+      "Târgu Jiu",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T07:37:12.923Z",
+    "status": "scraped",
+    "tags": [
+      "mentenanta electrica",
+      "automatizare"
+    ],
+    "matchPercentage": 74,
+    "reason": "Rolul de mentenanta electromecanica si automatizari pe echipamente industriale se potriveste cu competentele tehnice electrice si nivelul de experienta."
+  },
+  {
+    "url": "https://furnicaziliera.ro/locuri-de-munca/electrician-automatizari-si-mecanic-mentenanta-utilaje-489",
+    "title": "ELECTRICIAN AUTOMATIZĂRI si MECANIC MENTENANTA UTILAJE",
+    "company": "FURNICA ZILIERA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.554Z",
+    "status": "scraped",
+    "tags": [
+      "automatizare",
+      "mentenanta electrica"
+    ],
+    "matchPercentage": 73,
+    "reason": "Jobul combina mentenanta electrica si automatizari pe utilaje, ceea ce se potriveste direct cu competentele tehnice electrice."
+  },
+  {
+    "url": "https://hidroserv.ro/jobs/ssrh-rm-valcea-concurs-extern-1-post-inginer-pram-12-11-2026",
+    "title": "SSRH Rm. Valcea – Concurs extern, 1 post inginer PRAM 12.11.2026",
+    "company": "HIDROSERV SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-01T00:07:57.072Z",
+    "status": "scraped",
+    "tags": [
+      "masurari electrice",
+      "reglaj automat"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rolul de inginer PRAM este relevant pentru protecții, automatizări și măsurători electrice, dar descrierea postului este limitată."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160593355-robot-programmer",
+    "title": "Robot Programmer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:51:36.823Z",
+    "status": "scraped",
+    "tags": [
+      "automatizare",
+      "programare"
+    ],
+    "matchPercentage": 72,
+    "reason": "Programator roboți cu modelare/simulare 3D, folosește automatizarea și programarea, nivel potrivit."
   },
   {
     "url": "https://www.elektrosmart.ro/cariere/instalator-panouri-fotovoltaice",
@@ -206,97 +402,11 @@
     "date": "2026-11-29T21:16:40.537Z",
     "status": "scraped",
     "tags": [
-      "instalatii electrice",
-      "energie regenerabila"
-    ],
-    "matchPercentage": 82,
-    "reason": "Montajul panourilor fotovoltaice include conexiuni electrice și cablare către invertor, la nivel de începător."
-  },
-  {
-    "url": "https://furnicaziliera.ro/locuri-de-munca/electrician-mentenanta-499",
-    "title": "ELECTRICIAN MENTENANTA",
-    "company": "FURNICA ZILIERA SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.554Z",
-    "status": "scraped",
-    "tags": [
-      "reglaj automat",
-      "masurari electrice"
-    ],
-    "matchPercentage": 82,
-    "reason": "Mentenanta electrica si automatizari in fabrica, cu minim 2 ani experienta."
-  },
-  {
-    "url": "https://www.erbasu.ro/job/inginer-instalatii-executie-cluj",
-    "title": "INGINER INSTALATII - EXECUTIE - Construcții Erbașu",
-    "company": "ERBASU EDIL CONSTRUCT SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.080Z",
-    "status": "scraped",
-    "tags": [
-      "instalații electrice",
-      "securitate electrică"
-    ],
-    "matchPercentage": 80,
-    "reason": "Inginer instalații execuție explicit deschis candidaților la început de carieră."
-  },
-  {
-    "url": "https://mediere.anofm.ro/app/module/mediere/job/3413423",
-    "title": "ELECTRICIAN MONTARE SI REPARATII LINII ELECTRICE AERIENE",
-    "company": "ELECTROCONSTRUCTIA ELCO SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T20:57:48.570Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "distributie energie"
-    ],
-    "matchPercentage": 80,
-    "reason": "Electrician la montarea și repararea liniilor electrice aeriene, sub 3 ani experiență, domeniu direct din transportul și distribuția energiei."
-  },
-  {
-    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cluj-Napoca/Ignition-SCADA-Engineer_R00365802",
-    "title": "Ignition SCADA Engineer",
-    "company": "BESTJOBS RECRUTARE SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.112Z",
-    "status": "scraped",
-    "tags": [
-      "reglaj automat",
-      "achizitie date"
-    ],
-    "matchPercentage": 80,
-    "reason": "Inginer SCADA si PLC in automatizari industriale, cu 2+ ani experienta, nivel mid acceptabil."
-  },
-  {
-    "url": "https://furnicaziliera.ro/locuri-de-munca/electrician-automatizari-si-mecanic-mentenanta-utilaje-489",
-    "title": "ELECTRICIAN AUTOMATIZĂRI si MECANIC MENTENANTA UTILAJE",
-    "company": "FURNICA ZILIERA SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.554Z",
-    "status": "scraped",
-    "tags": [
-      "reglaj automat",
+      "energie regenerabila",
       "instalatii electrice"
     ],
-    "matchPercentage": 80,
-    "reason": "Electrician automatizari pentru mentenanta utilajelor si instalatiilor electrice, minim 2 ani experienta."
+    "matchPercentage": 72,
+    "reason": "Instalarea panourilor fotovoltaice si realizarea conexiunilor electrice sunt relevante pentru instalatii electrice si energie regenerabila."
   },
   {
     "url": "https://depanero.ro/cariere-depanero/instalator-sisteme-fotovoltaice",
@@ -310,151 +420,116 @@
     "date": "2026-11-29T21:16:40.499Z",
     "status": "scraped",
     "tags": [
-      "instalații electrice",
-      "energie regenerabilă"
+      "energie regenerabila",
+      "instalatii electrice"
     ],
-    "matchPercentage": 80,
-    "reason": "Instalarea sistemelor fotovoltaice folosește direct interpretarea schemelor electrice și cunoștințele de energie regenerabilă, iar 1 an experiență e la nivel junior."
+    "matchPercentage": 72,
+    "reason": "Instalarea sistemelor fotovoltaice, inclusiv interpretarea schemelor electrice, este relevanta pentru instalatii electrice si energie regenerabila."
   },
   {
-    "url": "https://apply.workable.com/j/93AABAA821",
-    "title": "Embedded C Software Engineer | Aviation",
-    "company": "GARMIN SERV SRL",
+    "url": "https://furnicaziliera.ro/locuri-de-munca/electrician-mentenanta-499",
+    "title": "ELECTRICIAN MENTENANTA",
+    "company": "FURNICA ZILIERA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.554Z",
+    "status": "scraped",
+    "tags": [
+      "mentenanta electrica",
+      "echipamente electrice"
+    ],
+    "matchPercentage": 70,
+    "reason": "Mentenanta electrica a utilajelor industriale este relevanta pentru domeniul electric, iar nivelul de experienta cerut este accesibil."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP",
+    "title": "Inginer Calitate Electrice",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Constanta",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T23:35:49Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "calitate"
+    ],
+    "matchPercentage": 68,
+    "reason": "Verifica documentatie tehnica electrica de joasa/medie/inalta tensiune si conformitatea lucrarilor electrice."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3453113",
+    "title": "ELECTRICIAN ECHIPAMENTE ELECTRICE SI ENERGETICE",
+    "company": "METRO CASH &amp; CARRY ROMANIA SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-30T18:06:04.509Z",
+    "status": "scraped",
+    "tags": [
+      "mentenanta electrica",
+      "securitate electrica"
+    ],
+    "matchPercentage": 65,
+    "reason": "Electrician pentru echipamente electrice și energetice, potrivire parțială pe domeniu, dar experiența cerută este ușor peste nivelul de început."
+  },
+  {
+    "url": "https://cauta.ro/locuri-de-munca/anunt/montator-reglor-depanator-aparate-electronice-telecomunicatii-radio-bucuresti-sectorul-3-3456046",
+    "title": "Montator-reglor, depanator aparate electronice, telecomunicații, radio",
+    "company": "SE CAUTĂ OM S.R.L.",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-29T21:16:40.556Z",
+    "status": "scraped",
+    "tags": [
+      "electronica",
+      "depanare"
+    ],
+    "matchPercentage": 65,
+    "reason": "Montator/depanator aparate electronice, folosește parțial cunoștințele de electronică și depanare."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/LWJJiTCyF7",
+    "title": "Network &amp; Security Engineer – OT / Industrial Networks",
+    "company": "E-INFRA S.A.",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-11-30T22:17:09Z",
+    "status": "scraped",
+    "tags": [
+      "SCADA",
+      "rețele calculatoare"
+    ],
+    "matchPercentage": 65,
+    "reason": "Rol OT pentru stații electrice, BESS și SCADA, potrivire parțială cu automatizarea și rețelele de calculatoare."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/iA6z785oQd",
+    "title": "Network &amp; Security Engineer – OT / Industrial Networks",
+    "company": "E-INFRA S.A.",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-29T21:16:40.545Z",
+    "date": "2026-11-30T22:17:09Z",
     "status": "scraped",
     "tags": [
-      "C/C++",
-      "microprocesoare"
-    ],
-    "matchPercentage": 78,
-    "reason": "Embedded C in aviatie foloseste direct programarea C si proiectarea sistemelor cu microprocesoare, fara cerinte senior."
-  },
-  {
-    "url": "https://hidroserv.ro/jobs/ssrh-curtea-de-arges-concurs-extern-2-posturi-electrician-pram-09-12-2026",
-    "title": "SSRH Curtea de Arges – Concurs extern 2 posturi electrician PRAM 09.12.2026",
-    "company": "HIDROSERV TOTAL SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.126Z",
-    "status": "scraped",
-    "tags": [
-      "reglaj automat",
-      "măsurări electrice"
-    ],
-    "matchPercentage": 75,
-    "reason": "Electrician PRAM, protecții, reglaj automat și măsurări, la servicii hidrotehnice, fără experiență cerută."
-  },
-  {
-    "url": "https://apply.workable.com/j/284F3EE8F8",
-    "title": "Telecommunications / SCADA Inspector",
-    "company": "INTERTEK INDUSTRY SERVICES ROMANIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T15:16:46.042Z",
-    "status": "scraped",
-    "tags": [
-      "masurari electrice",
-      "energii regenerabile"
-    ],
-    "matchPercentage": 75,
-    "reason": "Inspectie si testare SCADA in proiecte de energie regenerabila, domeniu relevant si fara cerinte senior."
-  },
-  {
-    "url": "https://bepco.ro/cariere-bepco/operator-la-instalatiile-din-centralele-electrice-departament-exploatare",
-    "title": "Operator la Instalațiile din Centralele Electrice / Departament Exploatare",
-    "company": "BEPCO SRL",
-    "location": [
-      "Brașov",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.086Z",
-    "status": "scraped",
-    "tags": [
-      "energie electrică",
-      "echipamente electrice"
-    ],
-    "matchPercentage": 70,
-    "reason": "Operator în exploatarea centralelor electrice, domeniu de producție a energiei, fără experiență cerută."
-  },
-  {
-    "url": "https://www.erbasu.ro/job/inginer-instalatii-executie-hd",
-    "title": "INGINER INSTALATII - EXECUTIE - Construcții Erbașu",
-    "company": "ERBASU EDIL CONSTRUCT SA",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-29T22:08:20.080Z",
-    "status": "scraped",
-    "tags": [
-      "instalații electrice",
-      "securitate electrică"
-    ],
-    "matchPercentage": 70,
-    "reason": "Inginer instalații execuție fără experiență cerută, domeniu parțial relevant."
-  },
-  {
-    "url": "https://spiact.ro/angajari/",
-    "title": "ELECTRICIAN IFTE",
-    "company": "SPIACT CRAIOVA S.A.",
-    "location": [
-      "Craiova",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T06:03:50Z",
-    "status": "scraped",
-    "tags": [
-      "instalații electrice",
-      "echipamente electrice"
+      "SCADA",
+      "rețele calculatoare"
     ],
     "matchPercentage": 65,
-    "reason": "Electrician la o firmă de electrificare și telecomandă feroviară, fără experiență indicată."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/mecanic-intretinere-si-mentenanta-incubator-tartasesti-dambovita",
-    "title": "Mecanic intretinere si mentenanta incubator",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.540Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanță",
-      "automatizări"
-    ],
-    "matchPercentage": 60,
-    "reason": "Acceptă studii în electric/automatizări pentru întreținerea și diagnosticarea echipamentelor, fără a cere experiență obligatorie."
-  },
-  {
-    "url": "https://moveos.ro/locuri-de-munca/fagaras/tehnician-mentenanta-q5o8pnt",
-    "title": "Tehnician Mentenanta",
-    "company": "MOVEOS SRL",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-11-29T21:16:40.492Z",
-    "status": "scraped",
-    "tags": [
-      "mentenanță",
-      "automomatizare"
-    ],
-    "matchPercentage": 60,
-    "reason": "Mentenanța echipamentelor industriale folosește cunoștințe de electric/automatizări și lucrul cu senzori, la nivel de începător."
+    "reason": "Rol OT pentru stații electrice, BESS și SCADA, potrivire parțială cu automatizarea și rețelele de calculatoare."
   }
 ]
