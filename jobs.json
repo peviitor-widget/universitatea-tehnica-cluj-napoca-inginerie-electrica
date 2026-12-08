@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/PVQhsUXFlR",
-    "title": "SCADA Engineer",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "automatizare",
-      "SCADA"
-    ],
-    "matchPercentage": 91,
-    "reason": "Inginer SCADA pentru automatizări de stații electrice (RTU/PLC, IEC 61850, comisionare) se potrivește direct cu profilul electric."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hovUA2LIdx",
-    "title": "SCADA Engineer",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "automatizare",
-      "SCADA"
-    ],
-    "matchPercentage": 91,
-    "reason": "Inginer SCADA pentru automatizări de stații electrice (RTU/PLC, IEC 61850, comisionare) se potrivește direct cu profilul electric."
-  },
-  {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/B5YbGEBGbY",
     "title": "Inginer Proiectant Instalatii Secundare",
     "company": "ELECTROGRUP SA",
@@ -44,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "protectii electrice",
-      "automatizari"
+      "proiectare electrica",
+      "automatizare"
     ],
-    "matchPercentage": 90,
-    "reason": "Proiectare instalații secundare, protecții, SCADA și selecție echipamente se potrivesc direct profilului electric."
+    "matchPercentage": 92,
+    "reason": "Proiectarea instalațiilor secundare, protecții și scheme de comandă se potrivește direct cu competențele de inginerie electrică."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/cD3jA97IQS",
@@ -62,14 +26,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "protectii electrice",
-      "automatizari"
+      "proiectare electrica",
+      "automatizare"
     ],
-    "matchPercentage": 90,
-    "reason": "Proiectare instalații secundare, protecții, SCADA și selecție echipamente se potrivesc direct profilului electric."
+    "matchPercentage": 92,
+    "reason": "Rol de proiectant instalații secundare foarte relevant pentru protecții, comandă și integrare SCADA în sisteme electrice."
+  },
+  {
+    "url": "https://mediere.anofm.ro/app/module/mediere/job/3447050",
+    "title": "INGINER ELECTRICIAN",
+    "company": "VERTATEL INTERNATIONAL S.R.L.",
+    "location": [
+      "MAGURELE",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:49:45Z",
+    "status": "scraped",
+    "tags": [
+      "instalatii electrice",
+      "norme securitate"
+    ],
+    "matchPercentage": 82,
+    "reason": "Poziție de inginer electrician fără experiență, potrivită pentru absolvent în domeniul instalațiilor și lucrărilor electrice."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/FOs0fT7Gtj",
@@ -80,104 +62,84 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "proiectare instalatii",
-      "dimensionare echipamente"
-    ],
-    "matchPercentage": 86,
-    "reason": "Proiectare de instalații electrice primare în stații, aliniată direct cu competențele de proiectare și dimensionare."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/0lIDQtu2zZ",
-    "title": "Inginer Proiectare Instalatii Electrice Primare",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "proiectare instalatii",
-      "dimensionare echipamente"
-    ],
-    "matchPercentage": 86,
-    "reason": "Proiectare de instalații electrice primare în stații, aliniată direct cu competențele de proiectare și dimensionare."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/aACOOYIBiP",
-    "title": "Inginer Calitate Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Constanta",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "calitate electrica"
-    ],
-    "matchPercentage": 85,
-    "reason": "QA/QC pentru lucrări electrice JT/MT/IT, planuri de calitate și verificări tehnice sunt direct relevante."
-  },
-  {
-    "url": "https://www.randstad.ro/locuri-de-munca/inginer-ofertare-proiecte-fotovoltaice_voluntari_5522/",
-    "title": "inginer ofertare - proiecte fotovoltaice",
-    "company": "RANDSTAD ROMANIA SRL",
-    "location": [
-      "Voluntari",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:12:52.165Z",
-    "status": "scraped",
-    "tags": [
-      "surse regenerabile",
-      "proiectare instalatii"
-    ],
-    "matchPercentage": 83,
-    "reason": "Inginer ofertare pentru proiecte fotovoltaice, relevant direct pentru competențe de energie regenerabilă și proiectare electrică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/LMxWN4v9hE",
-    "title": "Inginer Ofertare Regenerabile",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "surse regenerabile",
-      "dimensionare echipamente"
+      "proiectare instalații",
+      "dimensionare"
     ],
     "matchPercentage": 82,
-    "reason": "Inginer ofertare pentru proiecte regenerabile implică soluții tehnice și dimensionare în energie, potrivit profilului electric."
+    "reason": "Proiectarea instalațiilor electrice primare și dimensionarea echipamentelor corespund direct competențelor de inginerie electrică, iar rolul de inginer este compatibil cu nivel junior/mid."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/qYiMOOmNyb",
-    "title": "Inginer Ofertare Regenerabile",
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162476972-working-student-production-maintenance",
+    "title": "Working Student - Production Maintenance",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "siguranta electrica",
+      "mentenanta electrica"
+    ],
+    "matchPercentage": 82,
+    "reason": "Rol de working student în mentenanță, cu inspecții tehnice și activități de siguranță electrică pe echipamente."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/PVQhsUXFlR",
+    "title": "SCADA Engineer",
     "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "surse regenerabile",
-      "dimensionare echipamente"
+      "SCADA",
+      "automatizare"
     ],
     "matchPercentage": 82,
-    "reason": "Inginer ofertare pentru proiecte regenerabile implică soluții tehnice și dimensionare în energie, potrivit profilului electric."
+    "reason": "Configurare si testare SCADA, RTU/PLC si automatizare de statii, domeniu direct."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hovUA2LIdx",
+    "title": "SCADA Engineer",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:47:08Z",
+    "status": "scraped",
+    "tags": [
+      "SCADA",
+      "automatizare"
+    ],
+    "matchPercentage": 82,
+    "reason": "Configurare si testare SCADA, RTU/PLC si automatizare de statii, domeniu direct."
+  },
+  {
+    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715589-electronics-hardware-design-engineer",
+    "title": "Electronics Hardware Design Engineer",
+    "company": "ROBERT BOSCH SRL",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:55:16.753Z",
+    "status": "scraped",
+    "tags": [
+      "electronica",
+      "testare"
+    ],
+    "matchPercentage": 78,
+    "reason": "Proiectarea hardware electronică pentru automotive folosește direct competențe de electronică și testare, iar nivelul de inginer este potențial compatibil cu junior/mid."
   },
   {
     "url": "https://electrogrup.applytojob.com/apply/jobs/details/oguBZks74u",
@@ -188,14 +150,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
       "instalatii electrice",
       "calitate electrica"
     ],
-    "matchPercentage": 80,
-    "reason": "Verificarea calității lucrărilor de instalații electrice se potrivește direct competențelor de instalații și calitate."
+    "matchPercentage": 74,
+    "reason": "Rol de inginer calitate electrică relevant pentru instalații electrice și verificări tehnice, deși nivelul de experiență nu este specificat."
   },
   {
     "url": "https://www.ejobs.ro/user/locuri-de-munca/inginer-mentenanta-hemeius-bacau/99289168",
@@ -209,50 +171,68 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:15:27Z",
+    "date": "2026-12-07T18:28:30Z",
     "status": "scraped",
     "tags": [
-      "mentenanta electrica",
-      "electronica"
+      "mentenanta",
+      "masurari"
     ],
-    "matchPercentage": 80,
-    "reason": "Rol de mentenanță electrică/electronică în industrie, potrivit pentru absolvent sau student la electrotehnică/electronică."
+    "matchPercentage": 72,
+    "reason": "Mentenanta si reparatii echipamente electrice/electronice, adresat studentilor tehnici."
   },
   {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/hdJCNz3hKz",
-    "title": "Inginer Calitate Electrice",
+    "url": "https://www.randstad.ro/locuri-de-munca/inginer-ofertare-proiecte-fotovoltaice_voluntari_5522/",
+    "title": "inginer ofertare - proiecte fotovoltaice",
+    "company": "RANDSTAD ROMANIA SRL",
+    "location": [
+      "Voluntari",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:23:45.182Z",
+    "status": "scraped",
+    "tags": [
+      "energie regenerabilă",
+      "instalații electrice"
+    ],
+    "matchPercentage": 72,
+    "reason": "Rol de inginerie în proiecte fotovoltaice (energie regenerabilă), relevant pentru competențe electrice; nivelul nu este specificat ca senior, dar partea de ofertare poate fi parțial comercială."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/LMxWN4v9hE",
+    "title": "Inginer Ofertare Regenerabile",
+    "company": "ELECTROGRUP SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-07T18:47:08Z",
+    "status": "scraped",
+    "tags": [
+      "surse regenerabile",
+      "proiectare"
+    ],
+    "matchPercentage": 64,
+    "reason": "Ofertare tehnica pentru regenerabile, potrivire partiala pe proiectare energie regenerabila."
+  },
+  {
+    "url": "https://electrogrup.applytojob.com/apply/jobs/details/qYiMOOmNyb",
+    "title": "Inginer Ofertare Regenerabile",
     "company": "ELECTROGRUP SA",
     "location": [
       "Cluj-Napoca",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:24:37Z",
+    "date": "2026-12-07T18:47:08Z",
     "status": "scraped",
     "tags": [
-      "instalatii electrice",
-      "calitate electrica"
+      "surse regenerabile",
+      "proiectare"
     ],
-    "matchPercentage": 78,
-    "reason": "Controlul calității în proiecte electrice implică instalații, standarde și verificări tehnice relevante."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/sb5lRNop3u",
-    "title": "Inginer Calitate Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Iași",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "calitate electrica"
-    ],
-    "matchPercentage": 78,
-    "reason": "Controlul calității în proiecte electrice implică instalații, standarde și verificări tehnice relevante."
+    "matchPercentage": 64,
+    "reason": "Ofertare tehnica pentru regenerabile, potrivire partiala pe proiectare energie regenerabila."
   },
   {
     "url": "https://apply.workable.com/j/284F3EE8F8",
@@ -263,85 +243,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:25:28.408Z",
+    "date": "2026-12-07T18:48:08.219Z",
     "status": "scraped",
     "tags": [
-      "automatizare",
-      "masurari electrice"
+      "SCADA",
+      "masurari"
     ],
-    "matchPercentage": 74,
-    "reason": "Inspectie SCADA/telecomunicații în proiecte industriale/renewables, relevantă pentru automatizare și măsurători, dar descrierea este generică."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/b1I5LokK3w",
-    "title": "Inginer Implementare Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Piatra-Neamt",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "masurari electrice"
-    ],
-    "matchPercentage": 72,
-    "reason": "Activități de implementare și măsurători electrice MT/IT relevante, dar nivelul de experiență nu este specificat clar."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/DXLHzwvIPf",
-    "title": "Inginer Implementare Electrice",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Sibiu",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "masurari electrice"
-    ],
-    "matchPercentage": 72,
-    "reason": "Activități de implementare și măsurători electrice MT/IT relevante, dar nivelul de experiență nu este specificat clar."
-  },
-  {
-    "url": "https://electrogrup.applytojob.com/apply/jobs/details/qjslVELwJw",
-    "title": "Inginer Calitate Instalatii",
-    "company": "ELECTROGRUP SA",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:24:37Z",
-    "status": "scraped",
-    "tags": [
-      "instalatii electrice",
-      "calitate electrica"
-    ],
-    "matchPercentage": 68,
-    "reason": "Calitate instalații MEP include componentă electrică relevantă, dar domeniul este doar parțial electric."
-  },
-  {
-    "url": "https://apply.workable.com/j/93AABAA821",
-    "title": "Embedded C Software Engineer | Aviation",
-    "company": "GARMIN CLUJ SRL",
-    "location": [
-      "Cluj-Napoca",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T14:51:57.991Z",
-    "status": "scraped",
-    "tags": [
-      "C/C++",
-      "microprocesoare"
-    ],
-    "matchPercentage": 62,
-    "reason": "Rol embedded C cu legături la microprocesoare, dar focusul principal este dezvoltare software, nu inginerie electrică."
+    "matchPercentage": 63,
+    "reason": "Inspectie si testare SCADA in sectorul energiei, potrivire partiala pe masurari si automatizare."
   }
 ]
